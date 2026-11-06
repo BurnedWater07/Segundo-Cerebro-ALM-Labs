@@ -1,0 +1,14 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+
+# Local OS/editor artifacts
+.DS_Store
+Thumbs.db
