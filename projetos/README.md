@@ -4,7 +4,7 @@ Os projetos recebem diretórios próprios somente quando Mateus iniciar trabalho
 
 ## Repositórios e fontes canônicas
 
-Comece pelo repositório responsável pelo código e pela documentação do projeto. Para tarefas e prioridades, siga o backlog indicado pelo próprio projeto, quando houver. Este índice não mantém cópias de backlogs nem indica o estado de execução dos projetos. Não há um backlog de projetos identificado nesta base.
+Comece pelo repositório responsável pelo código e pela documentação do projeto. Para tarefas e prioridades, siga o backlog indicado pelo próprio projeto, quando houver. Este índice não é um backlog central: não replica tarefas, prioridades ou estados de execução.
 
 | Projeto | Repositório | Fonte para começar (caminho no repositório) |
 |---|---|---|
@@ -15,7 +15,9 @@ Comece pelo repositório responsável pelo código e pela documentação do proj
 | Projeto-CT | [BurnedWater07/Projeto-CT](https://github.com/BurnedWater07/Projeto-CT) | `docs/roadmap/BACKLOG.md` e `docs/operations/WORKLOG.md` |
 | Segundo-Cerebro-ALM-Labs | [BurnedWater07/Segundo-Cerebro-ALM-Labs](https://github.com/BurnedWater07/Segundo-Cerebro-ALM-Labs) | [Guia da base](../README.md) e [governança vigente](../governanca/regras.md) |
 
-Em 29 de novembro de 2026, uma consulta autenticada à API do GitHub confirmou os seis destinos canônicos como repositórios privados. Os caminhos de documentação foram conferidos nos checkouts locais; não são evidência de sincronização ou de acesso para outros agentes. A [decisão inicial](../decisoes/DEC-0001-repositorio-inicial.md) preserva o nome histórico `SegundoCerebro-AlmLabs`.
+**Evidência dos destinos:** em 29 de novembro de 2026, a consulta autenticada à API do GitHub registrada no histórico deste índice confirmou os seis destinos como repositórios privados. Essa observação não comprova acesso para outros agentes.
+
+**Evidência dos caminhos:** os caminhos de documentação foram conferidos nos checkouts locais na mesma rodada. Essa conferência não comprova que esses arquivos estejam disponíveis na revisão publicada nem que as cópias estejam sincronizadas. A [decisão inicial](../decisoes/DEC-0001-repositorio-inicial.md) preserva o nome histórico `SegundoCerebro-AlmLabs`.
 
 ## Onboarding de um projeto
 

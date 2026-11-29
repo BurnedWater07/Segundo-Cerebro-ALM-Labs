@@ -28,4 +28,4 @@ A operação é pequena e atualmente há apenas um agente. Um repositório e um 
 
 ## Estado
 
-Aceita como direção inicial; o remoto e a chave de deploy foram verificados em 2026-11-06. Revisar quando existir a conta de automação ou o cenário de acesso mudar.
+Aceita como direção inicial; o remoto histórico e a chave de deploy foram verificados em 2026-11-06. Para localizar o repositório, consulte o [índice de projetos](../projetos/README.md#repositórios-e-fontes-canônicas). A verificação histórica não confirma o acesso atual. Revisar quando existir a conta de automação ou o cenário de acesso mudar.
