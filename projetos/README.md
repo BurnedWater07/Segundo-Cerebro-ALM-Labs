@@ -19,6 +19,8 @@ Comece pelo repositório responsável pelo código e pela documentação do proj
 
 **Evidência dos caminhos:** os caminhos de documentação foram conferidos nos checkouts locais na mesma rodada. Essa conferência não comprova que esses arquivos estejam disponíveis na revisão publicada nem que as cópias estejam sincronizadas. A [decisão inicial](../decisoes/DEC-0001-repositorio-inicial.md) preserva o nome histórico `SegundoCerebro-AlmLabs`.
 
+**Revalidação local — 30/11/2026.** A revisão `db628e3` inclui o índice iniciado em `bd227d9`. Foram conferidos 15 links internos, incluindo duas âncoras, e a presença dos seis destinos no índice. A proposta de colaboração em `governanca/colaboracao-por-agentes.md` permanece em rascunho; a conferência não adota a política nem concede acesso.
+
 ## Onboarding de um projeto
 
 1. Identificar repositório e ambiente autorizados.
