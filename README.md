@@ -7,7 +7,7 @@ Base de conhecimento compartilhável para Mateus e agentes explicitamente autori
 | Necessidade | Consulte |
 |---|---|
 | Preferências de colaboração | `perfil/mateus.md` |
-| Visão e objetivos da ALM Labs | `alm-labs/visao-geral.md` |
+| Visão e objetivos da ALMI Labs | `alm-labs/visao-geral.md` |
 | Infraestrutura conhecida | `infraestrutura/inventario.md` |
 | Ambiente e direção de desenvolvimento | `desenvolvimento/ambiente.md` |
 | Regras de consulta, evidência e acesso | [Instruções da base](AGENTS.md) e [governança vigente](governanca/regras.md) |

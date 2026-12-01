@@ -1,6 +1,6 @@
 # Skills
 
-Esta pasta guarda procedimentos reutilizáveis, não conhecimento específico de um cliente ou projeto. Ainda não há skills da ALM Labs consolidadas nesta base.
+Esta pasta guarda procedimentos reutilizáveis, não conhecimento específico de um cliente ou projeto. Ainda não há skills da ALMI Labs consolidadas nesta base.
 
 ## Formato
 

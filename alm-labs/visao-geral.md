@@ -8,11 +8,11 @@ sources:
   - declarações diretas de Mateus nesta entrevista
 ---
 
-# ALM Labs — visão geral
+# ALMI Labs — visão geral
 
 ## Empresa e serviços
 
-A ALM Labs é atualmente operada por Mateus. Desenvolve soluções sob medida para empresas e pequenos negócios, sem nicho específico, incluindo automações e sistemas web para organizar e automatizar o dia a dia. [CONFIRMADO PELO MATEUS; fonte: entrevista]
+A ALMI Labs é atualmente operada por Mateus. Desenvolve soluções sob medida para empresas e pequenos negócios, sem nicho específico, incluindo automações e sistemas web para organizar e automatizar o dia a dia. [CONFIRMADO PELO MATEUS; fonte: entrevista]
 
 ## Operação atual e modelo comercial
 

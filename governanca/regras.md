@@ -36,7 +36,7 @@ Ao concluir uma tarefa, avalie se surgiu fato durável, correção, decisão, pr
 Classificação inicial:
 
 - `shared`: adequado para todos os agentes autorizados a consultar a base.
-- `internal`: informação interna da ALM Labs, disponível somente aos agentes que Mateus autorizar.
+- `internal`: informação interna da ALMI Labs, disponível somente aos agentes que Mateus autorizar.
 - `personal-restricted`: não armazenar no repositório compartilhado; usar armazenamento separado com controles efetivos, se necessário.
 
 Rótulos são orientação, não controles técnicos. Quem tem acesso ao repositório pode ler seus arquivos. Segredos, tokens, chaves privadas e dados identificáveis de clientes ficam fora desta base. A memória do agente também não é cofre.

@@ -8,12 +8,12 @@ Comece pelo repositório responsável pelo código e pela documentação do proj
 
 | Projeto | Repositório | Fonte para começar (caminho no repositório) |
 |---|---|---|
-| ALM-Labs | [BurnedWater07/ALM-Labs](https://github.com/BurnedWater07/ALM-Labs) | `README.md` (brief da landing); [visão geral nesta base](../alm-labs/visao-geral.md) |
+| ALMI Labs | [BurnedWater07/ALM-Labs](https://github.com/BurnedWater07/ALM-Labs) | `README.md` (brief da landing); [visão geral nesta base](../alm-labs/visao-geral.md) |
 | A-Sua-Grana | [BurnedWater07/A-Sua-Grana](https://github.com/BurnedWater07/A-Sua-Grana) | `docs/PENDENCIAS.md` e `docs/PENDENCIAS_DO_MATEUS.md` |
 | Estoque-Reciplan | [BurnedWater07/Estoque-Reciplan](https://github.com/BurnedWater07/Estoque-Reciplan) | `docs/ROADMAP.md` (roteiro por etapa) |
 | Priscila-Felix-Nails | [BurnedWater07/Priscila-Felix-Nails](https://github.com/BurnedWater07/Priscila-Felix-Nails) | `roadmap.md` |
 | Projeto-CT | [BurnedWater07/Projeto-CT](https://github.com/BurnedWater07/Projeto-CT) | `docs/roadmap/BACKLOG.md` e `docs/operations/WORKLOG.md` |
-| Segundo-Cerebro-ALM-Labs | [BurnedWater07/Segundo-Cerebro-ALM-Labs](https://github.com/BurnedWater07/Segundo-Cerebro-ALM-Labs) | [Guia da base](../README.md) e [governança vigente](../governanca/regras.md) |
+| Segundo Cérebro da ALMI Labs | [BurnedWater07/Segundo-Cerebro-ALM-Labs](https://github.com/BurnedWater07/Segundo-Cerebro-ALM-Labs) | [Guia da base](../README.md) e [governança vigente](../governanca/regras.md) |
 
 **Evidência dos destinos:** em 29 de novembro de 2026, a consulta autenticada à API do GitHub registrada no histórico deste índice confirmou os seis destinos como repositórios privados. Essa observação não comprova acesso para outros agentes.
 
