@@ -1,0 +1,16 @@
+# Conselho de Skills da ALMI Labs
+
+Estado: proposta operacional preparada para piloto, 04/12/2026. O objetivo e a revisao conjunta foram solicitados pelo responsavel; a instalacao, credenciais, configuracao, publicacao e ativacao recorrente ainda precisam de verificacao. Este documento nao substitui AGENTS.md, governanca/regras.md ou decisoes vigentes. A proposta geral de colaboracao por agentes ainda precisa de formalizacao.
+
+## Escopo e autoridade
+
+- Hermes coordena; Codex CLI independente revisa. Ambos propoem a partir de evidencia, inclusive aprendizado anterior. Um escritor por vez em worktree experimental; checkout oficial fica sincronizado com a revisao aprovada. A copia local existente continua sendo a origem de trabalho; Git remoto e fonte publicada oficial. Nenhum processo compartilha HERMES_HOME ou credencial de publicacao com outro agente. Worktree nao e isolamento de credenciais.
+- Conselho usa uma fila de reunioes no Kanban; inbox local deduplica e evita ciclos vazios. Rotina semanal sugerida sexta 16h America/Sao_Paulo; horario e perfil sao parametros a confirmar no piloto. Sem candidato elegivel ou com reuniao pendente, nenhum modelo do Conselho acorda. A rotina mensal compara metadados; nao roda auditoria integral nem busca ampla na internet por padrao.
+- Primeiro, inventariar o acervo de aprendizado ja salvo; depois revisar por lotes. Fatos/privacidade ficam com Hermes no perfil original; nao levar memorias e sessoes ao Codex. Avaliar aplicabilidade, validade, duplicidade, evidencias, seguranca e custo, nao apenas contagem de uso.
+- Autorizar leitura e propostas; escrita experimental somente no escopo e worktree designados. Arquivamento, exclusao, governanca, seguranca, scripts, dependencia nova, instalacao, mudanca nativa ou de memoria e configuracao requerem decisao especifica. Não alterar controles do Conselho durante seu proprio ciclo. O primeiro piloto e manual. Curator automatico desativado no perfil do Conselho se aprovado; avaliar revisao de fundo separadamente, sem desabilitar aprendizado util indiscriminadamente.
+- Revisao cruzada antes do relatorio, feedback do responsavel, segunda revisao cruzada e publicacao apenas do snapshot aprovado. Mudou base, diff, selecao, operacao ou risco relevante: nova aprovacao. Publicador separado e autenticado valida SHA e operacao; piloto manual. Nunca enviar patch privado ao remoto antes de aprovacao, mesmo em branch. Merge nao autoriza deploy.
+- Adiar se exceder orcamento; preservar estado, sem conversa infinita, sem novos polls por modelo. Ver `skills/agent-operations/skill-council/SKILL.md` e referencias. A meta inicial de 20 mil tokens por ciclo e teto de pausa de 30 mil medidos sao escolhas de piloto, nao limites garantidos.
+
+## Decisoes e homologacao
+
+Registrar adocao explicita e escopo permitido em `decisoes/`; verificar em `integracoes/skills-council.md` os caminhos, versoes, fontes e testes reais. Nao conceder ao modelo acesso a tokens GitHub de escrita. Configurar publicador com credencial minima somente apos validar permissao/fluxo. Sem acesso ao Codex, parar; nenhuma segunda opiniao simulada. Se o remoto rejeitar escrita, reportar sem contornar. Relatorios, banco de fila, memorias e evidencias privadas permanecem em volume local restrito.

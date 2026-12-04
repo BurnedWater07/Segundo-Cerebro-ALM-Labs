@@ -1,0 +1,3 @@
+interface:
+  display_name: "Auditoria de dependências"
+  short_description: "Auditoria de dependências para projetos da ALMI Labs"

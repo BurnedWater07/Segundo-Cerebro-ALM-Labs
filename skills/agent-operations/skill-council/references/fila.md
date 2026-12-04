@@ -1,0 +1,14 @@
+# Inbox local e trava do Conselho
+
+Helper autoral `../scripts/council_queue.py`, Python 3 e SQLite stdlib. O banco e estado privado fora do repo; nao e Kanban, nao guarda aprovacao, nem autentica identidades, nem envia mensagens. O operador instala a copia revisada em local protegido, com o arquivo de estado no volume persistente privado. O script nao executa skills, nao chama modelo/rede e nao abre arquivos de evidencias. A equipe deve sanitizar todos os campos antes de registrar. A autenticidade das evidencias e da identidade dos agentes e validada fora do helper.
+
+Com `ALMI_COUNCIL_DB` definido pelo operador, ou `--db /CAMINHO/PRIVADO/inbox.sqlite3` antes do subcomando:
+
+- `init` cria o esquema. Usar uma vez na instalacao autorizada.
+- `preflight` (tambem padrao sem subcomando) consulta pendencias e trava, emite JSON `wakeAgent` com contagem. Nao reserva candidatos nem consome gatilho. Erros retornam codigo nao zero e gate falso; investigar. Agendar no Hermes apenas depois de testar a interpretacao de `wakeAgent` da versao real.
+- `add --topic <id-canonico> --revision <sha256> --source hermes|codex|operator --kind historical-review|recheck|new|improve|consolidate|restrict --summary <frase> --evidence <ponteiro> --priority 0|1|2`. SHA-256 do material sanitizado e evidencia relevante. Mesmo topico+revisao nao duplica, mesmo se fechado. Evidencias adicionais ficam no relatorio local. O hash nao e um certificado de verdade nem anonimiza dados pessoais.
+- `claim --base <sha-git-completo> --limit 3` reserva lote atomicamente, com reuniao unica. Se houver estoque historico/recheck, garante ao menos uma vaga em lotes >=2. O coordenador cria/associa um card Kanban ao ID retornado, sem duplicar. Uma falha apos claim exige recuperar o mesmo ID, nao rodar novo claim.
+- `status [--meeting <ID>]` consulta contagem ou detalhes de uma reuniao local; evitar trazer detalhes de todo historico ao modelo. Nunca considerar estado como autorizacao.
+- `close --meeting <ID> --result <ID-candidata>=<destino> ...` exige destino de cada candidata. Destinos: keep, published, rejected, deferred, local-only, redirect, blocked. Apenas coordenador apos fechamento real; `blocked` requer resolucao explicita pelo operador (`--resolve-blocked`). Sem timeout/reabertura automatica. A reuniao fica bloqueada enquanto aguarda humano ou revisao.
+
+O Kanban e a fila oficial de trabalho. A inbox so evita duplicidade/acionamento inutil e armazena o saldo. A publicacao tem um gate separado. Restrinja permissao de escrita aos perfis autorizados e nao compartilhe o banco com o publicador como prova de aprovacao. A fila nao e uma fronteira de seguranca contra agente que pode editar o proprio banco; aprovacoes autenticas devem ficar fora dessa raiz. Fazer backup local restrito; nunca commit do SQLite.

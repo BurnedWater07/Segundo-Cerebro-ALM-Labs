@@ -1,0 +1,3 @@
+interface:
+  display_name: "Gestão de segredos"
+  short_description: "Gestão de segredos para projetos da ALMI Labs"
